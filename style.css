@@ -1,0 +1,134 @@
+/* --- Google Fonts: Inter --- */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* --- CSS Variables for easy theme customization --- */
+:root {
+    --gradient-start: #6a11cb;
+    --gradient-end: #2575fc;
+    --text-color-dark: #2c3e50;
+    --text-color-light: #7f8c8d;
+    --background-color: #eef2f7;
+    --card-background: #ffffff;
+    --star-color: #f39c12;
+    --shadow-color: rgba(44, 62, 80, 0.15);
+}
+
+/* --- Global Styles --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--background-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 40px;
+}
+
+/* --- Main Grid for Layout --- */
+.testimonial-grid {
+    display: grid;
+    place-items: center;
+    width: 100%;
+}
+
+/* --- Main Card Container --- */
+.testimonial-card-alt {
+    position: relative;
+    max-width: 450px;
+    width: 100%;
+    transition: transform 0.3s ease-in-out;
+}
+
+.testimonial-card-alt:hover {
+    transform: scale(1.03);
+}
+
+/* --- Background Gradient/Image Part --- */
+.testimonial-image-part {
+    background: linear-gradient(45deg, var(--gradient-start), var(--gradient-end));
+    height: 200px;
+    border-radius: 20px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.author-avatar-alt {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid var(--card-background);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    position: relative; /* To be on top of the deco-quote */
+    z-index: 2;
+}
+
+.deco-quote {
+    font-family: 'Times New Roman', Times, serif;
+    position: absolute;
+    top: 0;
+    right: 30px;
+    font-size: 150px;
+    color: rgba(255, 255, 255, 0.1);
+    z-index: 1;
+    line-height: 1;
+}
+
+/* --- Overlapping Content Part --- */
+.testimonial-content-part {
+    background-color: var(--card-background);
+    border-radius: 20px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 15px 40px var(--shadow-color);
+    
+    /* The key to the overlapping layout */
+    margin: -80px 20px 0 20px;
+    position: relative;
+    z-index: 10;
+}
+
+.testimonial-rating-alt {
+    color: var(--star-color);
+    font-size: 16px;
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+}
+
+.testimonial-quote-alt {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.7;
+    color: var(--text-color-light);
+    margin: 0;
+    padding: 0;
+    border: none;
+    margin-bottom: 25px;
+}
+
+.author-info-alt {
+    margin-top: 20px;
+}
+
+.author-name-alt {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--text-color-dark);
+    margin: 0;
+}
+
+.author-title-alt {
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--gradient-end);
+    margin: 4px 0 0;
+}
